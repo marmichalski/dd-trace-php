@@ -1,0 +1,23 @@
+src/DDTrace/Integrations/Exec/ExecIntegration.php
+  s_36368362f799eb::t_95e324ed3a03ec 74-75
+tests/Integrations/Exec/ExecIntegrationTest.php
+  s_36368362f799eb::t_9a5ae24167b448 263-292,775-777,840,844-845
+tracer/integrations/exec_integration.c
+  s_36368362f799eb::t_6dc496077e5af0 32-33,118-125,130-136,232-240,264-265,269,330-334,353,408-412
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ac38792f52e43d2bbbc2e8780b10675077d9c0e6",
+  "prompts": {},
+  "sessions": {
+    "s_36368362f799eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a284c8-5b53-7e82-bd73-2cc6e2f54e2b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
