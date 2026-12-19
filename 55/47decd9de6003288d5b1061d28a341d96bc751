@@ -1,0 +1,29 @@
+tests/ext/fibers/fiber_callback_scope.phpt
+  s_1f7f2e36fc06d3::t_98fea9c7bb44f5 1-51
+tests/ext/fibers/fiber_recursion_guard_generator.phpt
+  s_1f7f2e36fc06d3::t_ee5b7e8889d0f9 1-53
+tracer/hook/uhook.c
+  s_1f7f2e36fc06d3::t_ab1765a7474e44 126-143
+tracer/hook/uhook.h
+  s_1f7f2e36fc06d3::t_c69f268f7ca2cf 51,61-68,84-85
+tracer/hook/uhook_attributes.c
+  s_1f7f2e36fc06d3::t_d64514d43770d1 231,237,262-265
+tracer/hook/uhook_legacy.c
+  s_1f7f2e36fc06d3::t_77b375a6a3d9f4 22,37-38,41-43,47-53,100-105,143,159-162,181,220,269,400
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5547decd9de6003288d5b1061d28a341d96bc751",
+  "prompts": {},
+  "sessions": {
+    "s_1f7f2e36fc06d3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4dc694e-4883-4581-a558-222ab7d78cd9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
