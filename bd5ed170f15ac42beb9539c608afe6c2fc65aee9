@@ -1,0 +1,19 @@
+tests/Integrations/Exec/ExecIntegrationTest.php
+  s_36368362f799eb::t_e8efc0a641769e 745-747,810,814
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bd5ed170f15ac42beb9539c608afe6c2fc65aee9",
+  "prompts": {},
+  "sessions": {
+    "s_36368362f799eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a284c8-5b53-7e82-bd73-2cc6e2f54e2b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
