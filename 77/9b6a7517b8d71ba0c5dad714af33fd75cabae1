@@ -1,0 +1,33 @@
+tests/ext/fibers/fiber_recursion_guard.phpt
+  s_1f7f2e36fc06d3::t_d5ed0231d2202c 1-66
+tests/ext/traced_attribute_generator_recursion_guard.phpt
+  s_1f7f2e36fc06d3::t_d5c7aca3ebffbe 1-44
+tracer/ddtrace_globals.h
+  s_1f7f2e36fc06d3::t_207197545c94af 75-76
+tracer/handlers_fiber.c
+  s_1f7f2e36fc06d3::t_6d8ff11e209d4b 136
+tracer/hook/uhook.c
+  s_1f7f2e36fc06d3::t_eeccd3ddb2983b 1302-1305,1307-1311
+tracer/hook/uhook.h
+  s_1f7f2e36fc06d3::t_1ac2740a7fa6a1 20-68
+tracer/hook/uhook_attributes.c
+  s_1f7f2e36fc06d3::t_0883b9736cc57b 32,39-40,230,232,237-240,327-331,369
+tracer/hook/uhook_legacy.c
+  s_1f7f2e36fc06d3::t_b0af88a295b1da 20,32-33,105,110-113,260-262,267,380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "779b6a7517b8d71ba0c5dad714af33fd75cabae1",
+  "prompts": {},
+  "sessions": {
+    "s_1f7f2e36fc06d3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4dc694e-4883-4581-a558-222ab7d78cd9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
