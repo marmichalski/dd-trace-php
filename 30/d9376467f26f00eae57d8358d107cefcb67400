@@ -1,0 +1,29 @@
+tracer/ddtrace_globals.h
+  s_1f7f2e36fc06d3::t_8c0c069937a141 75-79
+tracer/handlers_fiber.c
+  s_1f7f2e36fc06d3::t_175b28c019183a 9,137,166
+tracer/hook/uhook.c
+  s_1f7f2e36fc06d3::t_f3e4e4dfd29ea1 1302-1382,1386-1389,1396-1402
+tracer/hook/uhook.h
+  s_1f7f2e36fc06d3::t_14443aae0c7970 21-30
+tracer/hook/uhook_attributes.c
+  s_1f7f2e36fc06d3::t_74023b8063f230 234,355
+tracer/hook/uhook_legacy.c
+  s_1f7f2e36fc06d3::t_b39d180e566903 108,255
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "30d9376467f26f00eae57d8358d107cefcb67400",
+  "prompts": {},
+  "sessions": {
+    "s_1f7f2e36fc06d3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4dc694e-4883-4581-a558-222ab7d78cd9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
