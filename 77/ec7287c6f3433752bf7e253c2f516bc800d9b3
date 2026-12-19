@@ -1,0 +1,23 @@
+tests/ext/fibers/fiber_recursion_guard.phpt
+  s_1f7f2e36fc06d3::t_ba174506d61a40 57
+tests/ext/fibers/fiber_stack_switch.phpt
+  s_1f7f2e36fc06d3::t_ac53b2f97e8e20 72,86-90,93
+tests/ext/traced_attribute_generator_recursion_guard.phpt
+  s_1f7f2e36fc06d3::t_82376dc5f82587 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "77ec7287c6f3433752bf7e253c2f516bc800d9b3",
+  "prompts": {},
+  "sessions": {
+    "s_1f7f2e36fc06d3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4dc694e-4883-4581-a558-222ab7d78cd9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
